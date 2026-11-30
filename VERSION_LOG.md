@@ -2,6 +2,14 @@
 
 Maintained change history. All dates use Asia/Singapore. Prototype versions are engineering identifiers, not approved product releases. Every change-bearing PR must update this file; see AGENTS.md. Historical entries below are reconstructed from inspected Git history, not newly asserted approvals.
 
+## Repository merge authority policy — 1 December 2026 SGT
+
+- State: documentation change. Review, merge and release evidence are tracked separately.
+- Changes: recorded the three named administrators and Pratheeksha’s required PR review in `AGENTS.md`. The prototype version stays as recorded below.
+- Verification: inspected the changed Markdown and account mapping. No runtime tests apply to this policy edit.
+- Outstanding gates: repository PR review and required GitHub checks.
+- Rollback: revert the policy and version-log changes through a reviewed PR.
+
 ## T06 local package security verification — 2 November 2026
 
 - State: scoped independent local security assessment and regression/scan artefacts on a separate stacked PR; final evidence in T06_SECURITY_REVIEW.md. No public release, platform-setting change, host certification or human approval implied.
