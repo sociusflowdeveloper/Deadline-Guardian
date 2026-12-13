@@ -2,6 +2,10 @@
 
 Maintained change history. All dates use Asia/Singapore. Prototype versions are engineering identifiers, not approved product releases. Every change-bearing PR must update this file; see AGENTS.md. Historical entries below are reconstructed from inspected Git history, not newly asserted approvals.
 
+## 13 December 2026 SGT | SociusFlow brand guidance
+
+Draft BRAND-EDITION-02.md guidance for Social Edition 02. Documentation only. Ticket unassigned, product version unchanged. Local patch checks only. CI, independent review and release remain outstanding. Revert the guidance change as a unit to roll back.
+
 ## Repository merge authority policy — 1 December 2026 SGT
 
 - State: documentation change. Review, merge and release evidence are tracked separately.
