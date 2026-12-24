@@ -5,8 +5,8 @@ Maintained change history. All dates use Asia/Singapore. Prototype versions are 
 ## Repository approval authority policy — 24 December 2026 SGT
 
 - Ticket/scope: owner-authorised repository approval-policy review; documentation only. Prototype and product versions remain as recorded below.
-- Changes: updated `AGENTS.md` to identify the final human repository decision-maker while retaining independent technical and human review, unresolved objection handling, CI, release and security gates. GitHub permissions and enforcement remain separate.
-- Verification: applied the supplied policy patch to the exact current main AGENTS.md with zero fuzz; current-head CI and independent review remain pending. No runtime tests or release checks have been run locally.
+- Changes: updated `AGENTS.md` and reconciled the final release-approval owner in `SECURITY-REQUIREMENTS.md`; updated the documentation register. Independent technical and human review, unresolved objection handling, CI, release and security gates remain. GitHub permissions and enforcement remain separate.
+- Verification: applied the supplied policy patch to the exact current main AGENTS.md with zero fuzz. The initial draft head passed CI; revised documentation requires fresh exact-head CI and independent review. No runtime tests or release checks have been run locally.
 - State: proposed review branch/PR; no merge, deployment, product release, contract change or access change. Existing discovery, rights, privacy and host gates remain open.
 - Rollback: close this PR before merge; after authorised merge, revert the policy and version-log changes through a reviewed PR.
 
