@@ -17,6 +17,6 @@ CONFIRMED: the inspected repository contains a Python standard-library local val
 | Bounded execution and exports | Input limits, no network, safe errors, CSV formula/Markdown sanitisation | Engineering |
 | Rights/privacy/age | Input rights, source/brand/licence clearance, approved notices and eligibility | Admin/privacy |
 | Host support | Actual installation/invocation evidence, provider capability/retention review | Engineering |
-| Recovery and release authority | User-file lifecycle explained, reviewed PR/CI and explicit product release decision | Admin |
+| Recovery and release authority | User-file lifecycle explained, reviewed PR/CI and explicit product release decision | Ethan (`@ethansociusflow`), as MD, under [AGENTS.md](AGENTS.md); independent review remains required |
 
 Historical local evidence is in T02–T06 records; this documentation pass does not rerun or expand that evidence. Existing 85/100 estimate is not certification or launch approval. Requirements for a future hosted service must be separately approved and threat-modelled before code.
