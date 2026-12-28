@@ -1,6 +1,6 @@
 ## Merge authority | 28 December 2026 SGT
 
-Only Ethan Yam (@ethansociusflow) or Kong Siang Kai may authorise a pull request merge. Either may decide alone, including on their own work. No second human sign-off is required for ordinary merge authority. This replaces all conflicting merge and human review instructions, including earlier delegations, author exemptions and permissions based solely on repository roles.
+Only Ethan Yam (@ethansociusflow) or Kong Siang Kai (@skkong28, GitHub ID 299051389) may authorise a pull request merge. Either may decide alone, including on their own work. No second human sign-off is required for ordinary merge authority. This replaces all conflicting merge and human review instructions, including earlier delegations, author exemptions and permissions based solely on repository roles.
 
 - Accept an explicit approving review, a PR comment or an authenticated company chat decision from either person. Verify the human identity and account mapping before relying on it. A display name, shared login, forwarded message, bot or agent action alone is insufficient. If identity or scope is uncertain, stop and ask.
 - Record the repository, PR number, full head SHA, approver, SGT time and decision link or traceable private reference. The decision or its unambiguous context must identify the revision. Keep private messages private. Renew approval after material changes.
